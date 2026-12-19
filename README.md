@@ -269,7 +269,7 @@ Served by **Starlette + Uvicorn** via `server.py` (default `http://127.0.0.1:800
 | :--- | :--- |
 | **Language** | Python `3.12` |
 | **Deep Learning & OCR** | `torch`, `torchvision`, `transformers` (`microsoft/trocr-small-handwritten`), `sentencepiece`, `huggingface_hub` |
-| **Computer Vision** | `opencv-python`, `numpy`, `scipy`, `pillow` |
+| **Computer Vision** | `opencv-python-headless`, `numpy`, `scipy`, `pillow` |
 | **Evaluation & Plots** | `scikit-learn`, `matplotlib`, `seaborn`, `pandas` |
 | **Backend & UI** | `starlette`, `uvicorn`, `python-multipart`, HTML5 / CSS3 / Vanilla JS, `streamlit` |
 | **Testing** | `pytest` (`25` unit & API integration tests) |
