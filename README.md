@@ -71,47 +71,6 @@ Build an automated, end-to-end handwritten document processing system that:
 3. **Segments & Recognizes** — Extracts digits, block letters, and cursive lines using a **3-tier hybrid recognition engine** combining PyTorch CNNs with IAM-domain Transformer OCR.
 4. **Exports Clean Results** — Delivers structured **JSON / CSV / TXT** transcriptions alongside **CamScanner-grade Clean PNG** outputs through a browser UI, Starlette REST API, Streamlit app, and 1-file Google Colab notebook.
 
----
-
-## Sample Showcase
-
-The pipeline handles real-world capture degradation (tilt, uneven shadows, speckle noise) and aligns structured cover sheets before extracting every field into typed JSON/CSV.
-
-<table>
-  <tr>
-    <th align="center" width="50%">Degraded Input — Tilted &amp; Shadowed Scan</th>
-    <th align="center" width="50%">Clean Reference Form — Aligned Layout</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="data/sample_forms/sample_tilted_shadow.png" alt="Tilted and shadowed handwritten form sample" width="100%" />
-      <br /><sub><code>data/sample_forms/sample_tilted_shadow.png</code></sub>
-    </td>
-    <td align="center">
-      <img src="data/sample_forms/sample_clean.png" alt="Clean handwritten exam cover form sample" width="100%" />
-      <br /><sub><code>data/sample_forms/sample_clean.png</code></sub>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><strong>Preview Extracted Ground-Truth JSON (<code>sample_clean_ground_truth.json</code>)</strong></summary>
-
-```json
-{
-  "Name": "SHOMBHUNATH KARAN",
-  "Registration_Number": "23013001548 of 2023-2024",
-  "Roll_Number": "23010346688",
-  "Programme": "Bachelor of Computer Applications (Honours)",
-  "Semester": "7th",
-  "Gender": "Male",
-  "Date": "10/12/2026",
-  "Course_Code": "BCA77207 (Pr)",
-  "Course_Name": "Image Processing"
-}
-```
-
-</details>
 
 ---
 
